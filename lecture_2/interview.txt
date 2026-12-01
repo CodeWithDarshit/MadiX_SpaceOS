@@ -1,0 +1,24 @@
+Q1. Why do computers use binary?
+
+Digital circuits can represent two distinguishable logical states reliably, commonly interpreted as 0 and 1.
+
+Q2. How many patterns can 5 bits represent?
+\[
+2^5=32
+\]
+
+Q3. What is the unsigned range of 8 bits?
+
+0 to 255.
+
+Q4. Why do we reverse remainders in Decimal-to-Binary conversion?
+
+Repeated division produces the least significant binary digit first. Reversing the remainders restores the correct place-value order.
+
+Q5. Why does Binary Conversion use a loop?
+
+Because we need to repeatedly divide by 2 until the number becomes zero. A loop avoids manually repeating the same operation.
+
+Q6. What is the Time Complexity of Decimal-to-Binary Conversion?
+
+\(O(\log_2 n)\), because the number is halved on each iteration.
